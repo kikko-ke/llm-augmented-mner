@@ -1,0 +1,100 @@
+{
+  "snapshot_date": "2026-12-13",
+  "source_commit": "131f6657631ae45edf718d644f57356d833828b5",
+  "scope": "Paper experiment implementation and CPU tests; original contents retained with LF line endings.",
+  "files": [
+    {
+      "path": "modules/tpm_llm_v1/__init__.py",
+      "sha256": "63a8451937951ab23cf11d7186ba7b3ff794c09df9d62378d97173b3dd151209"
+    },
+    {
+      "path": "modules/tpm_llm_v1/common.py",
+      "sha256": "2229b49361ae3d42bcb93bad9149c9bcbcb7a0bb1bd2815d5b7bf902adde0232"
+    },
+    {
+      "path": "modules/tpm_llm_v1/data.py",
+      "sha256": "cbc3bd3b5cd83bc9f5754677328b1364bab486c0bb2cbcccb5e786bfea76862e"
+    },
+    {
+      "path": "modules/tpm_llm_v1/features.py",
+      "sha256": "d0574b59aeabddddb0b1a0304aab50eb7b89c375edf740724ecbe0a274da77bf"
+    },
+    {
+      "path": "modules/tpm_llm_v1/model.py",
+      "sha256": "94bfd4c988fb14b2489feee001d1132ba45afd513a1153e1be53b766798f8adc"
+    },
+    {
+      "path": "modules/tpm_llm_v1/pipeline.py",
+      "sha256": "83179a9ead3ad290a5c07aa29f5719bee0e8b3914e58feabec9ba32f7df8044b"
+    },
+    {
+      "path": "modules/tpm_qwen_visual_v1/__init__.py",
+      "sha256": "d36c5ef0cf506c1faf45cd8695049b50867133f8d89adda478e115accc1a9636"
+    },
+    {
+      "path": "modules/tpm_qwen_visual_v1/features.py",
+      "sha256": "a934279d0c47a14bdeb7c3665dd2d8db0b07c84c835b9db1fb855adc94b2663d"
+    },
+    {
+      "path": "modules/tpm_qwen_visual_v1/pipeline.py",
+      "sha256": "3bfaa306ce185ba2e53de89c7bad474522f6f7fe6b6e24d0a5eed0fbe5053080"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "390d722179f13f56aeb54c419208482f85044f3fd7f02f339713d91204f0edd0",
+      "original_sha256": "ac9490a8031b41b34ca31eab6481939480c226467b83a78c8f4fe1a0609e4e58"
+    },
+    {
+      "path": "scripts/run_tpm_llm_v1.py",
+      "sha256": "cda21748a7d2e147cfa59197d3c68fa7ad65cdbcd16eb5cd6aaebee1965759c1"
+    },
+    {
+      "path": "scripts/run_tpm_llm_v1.sh",
+      "sha256": "511ed683824fe45cb612e4c63fa74e4f21492bbd56794dda3429641df0a1f579"
+    },
+    {
+      "path": "scripts/run_tpm_qwen_visual_v1.py",
+      "sha256": "c1cd7c80d503a0b4494832931389e41493323d7a8f024372ab101b02fe4fe0a1"
+    },
+    {
+      "path": "scripts/run_tpm_qwen_visual_v1.sh",
+      "sha256": "cb4a8fe2f52d23ef9ddfe02350f285428e776d13f6d576a3a23f89f1a37c4570"
+    },
+    {
+      "path": "scripts/evaluate_tpm_qwen_diagnostics_v1.py",
+      "sha256": "b23161afe5d40be065ac4fde9c2dc88c3b77c20f49e901c33ea1b074daec4900"
+    },
+    {
+      "path": "scripts/run_tpm_qwen_diagnostics_v1.sh",
+      "sha256": "e8271a3a06d53db8c0cc1409902cca93964dffab58ad640d158eed81e9f1a706"
+    },
+    {
+      "path": "scripts/run_tpm_qwen_studies_v1.py",
+      "sha256": "36ef68dd43e7ef624575d3e09526267f82b47db5a6370d5a47e7bc378ac3d5dc"
+    },
+    {
+      "path": "scripts/run_tpm_qwen_studies_v1.sh",
+      "sha256": "7004239694f5b2b27503082d9a5b57f8e4aeec10fe11870e9d7434b59d5b028e"
+    },
+    {
+      "path": "scripts/download_qwen7b_v1.py",
+      "sha256": "bfc7087b1660b6eebdc49022c8ebcc0eaf16f014f9852e388c966f55b04da923"
+    },
+    {
+      "path": "tests/test_tpm_llm_v1.py",
+      "sha256": "b9743a4303f2128b72d69b48c88272d1a9a52d3bba03bb36eb6e14a8099ee33d"
+    },
+    {
+      "path": "tests/test_tpm_qwen_visual_v1.py",
+      "sha256": "d18be06ce9076571a6a99cd5d373b7bdf5b0091ad68a4f8fb3c020ece5eb01ab"
+    },
+    {
+      "path": "tests/test_tpm_qwen_diagnostics_v1.py",
+      "sha256": "ee53909d28f6860db41125a4a887926cd6f5f6d0a0b4bc2db985c0f20c90622a"
+    },
+    {
+      "path": "tests/test_tpm_qwen_studies_v1.py",
+      "sha256": "2669c578632ac3c7cea3c0bc4bea14b2c45967f02545fe1a7effd509f3eed752"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Local environments and tools
+.venv/
+venv/
+.uv-cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest*/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Data, weights, cached features, predictions, and local experiment artifacts
+dataset/
+pretrained_models/
+outputs/
+outputs_*/
+logs/
+tmp/
+.tmp/
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.jsonl
+*.zip
